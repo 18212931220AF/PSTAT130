@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_university_rankings",
+  "source_file": "HW 1.sas",
+  "source_blob_sha": "dda036db752492622b05e43cea901e419d24a47b",
+  "source_commit": "ce08ec06060b7e623ef6bdd7b17d941a86d5fca2",
+  "notes": "PROC PRINT (default + noobs/label) against a DATALINES-built dataset (home.university_rankings_2022); libname 'home' redirected to a scratch path so the script's own DATA step runs unmodified."
+}

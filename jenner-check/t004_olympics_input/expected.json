@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T09:17:26Z",
+  "_captured_run_id": "r_a98c0cf4b9d9461bb2513f383d2ebe7e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 6 rows from DATALINES.",
+    "NOTE: Wrote work.Olympics (6 rows, 7 columns).",
+    "NOTE: PROC CONTENTS completed: 6 observations, 7 variables",
+    "NOTE: PROC PRINT completed: 6 observations printed, 7 variables",
+    "NOTE: Read 6 rows from DATALINES."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

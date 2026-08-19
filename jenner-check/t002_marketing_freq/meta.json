@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_marketing_freq",
+  "source_file": "HW 6.sas",
+  "source_blob_sha": "cf1cc46d63af79770417a397f8f4bbb7ab4654ef",
+  "source_commit": "ce08ec06060b7e623ef6bdd7b17d941a86d5fca2",
+  "notes": "PROC FREQ (default all-vars, two-way table job*marital, and with a custom $marfmt PROC FORMAT applied) against a mock bank-marketing-shaped dataset built inline to match hw.marketing's columns (job/marital/education/housing/loan/age/duration)."
+}

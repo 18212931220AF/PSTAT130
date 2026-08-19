@@ -1,0 +1,17 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library HOME assigned path=/tmp/work/r_37551ea6e52c4ee7b3a4f8cece700f0f/work/c8250c1a-f468-40c0-a4ac-d72e7ab8727a.
+NOTE: DATA home.university_rankings_2022
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote home.university_rankings_2022 (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=home.university_rankings_2022
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: PROC PRINT data=home.university_rankings_2022
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables

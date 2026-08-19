@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library HW assigned path=/tmp/work/r_a8d127d8df3b40e08bdae37124b82ac4/work/090bd0c0-c850-4b90-9c9f-585194367547.
+NOTE: DATA hw.marketing
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote hw.marketing (15 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $marfmt defined (6 ranges).
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

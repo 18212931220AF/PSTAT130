@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-08-19T09:17:26Z",
+  "_captured_run_id": "r_0089a65057d845aea160074d537fa47f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: Wrote hw.heart (20 rows, 8 columns).",
+    "NOTE: PROC CONTENTS completed: 20 observations, 8 variables",
+    "NOTE: Read 20 rows from hw.heart.",
+    "NOTE: Wrote Bacter (4 rows, 8 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

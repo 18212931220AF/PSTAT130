@@ -1,0 +1,86 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: wnba
+Observations:  10
+Variables:     11
+
+Variables (in alphabetical order):
+
+  #  Variable                   Type    Len  Format     Label
+---  -------------------------  ----  -----  ---------  -----
+  1  away_team_abbr             Char      3             
+  2  away_team_postgame_rating   Num      8             
+  3  away_team_pregame_rating    Num      8             
+  4  away_team_score             Num      8             
+  5  away_team_winprob           Num      8             
+  6  date                        Num      8  MMDDYY10.  
+  7  home_team_abbr             Char      3             
+  8  home_team_postgame_rating   Num      8             
+  9  home_team_pregame_rating    Num      8             
+ 10  home_team_score             Num      8             
+ 11  home_team_winprob           Num      8             
+
+-------------------------------------------------------------------------------
+
+
+  Obs  home_team_abbr  away_team_abbr        date  home_team_score  away_team_score  home_team_pregame_rating  home_team_postgame_rating  away_team_pregame_rating  away_team_postgame_rating  home_team_winprob  away_team_winprob
+-----  --------------  --------------  ----------  ---------------  ---------------  ------------------------  -------------------------  ------------------------  -------------------------  -----------------  -----------------
+    1  LVA             CHI             05/06/2022               93               92                      1580                       1591                      1602                       1588             0.5421             0.4579
+    2  SEA             MIN             05/08/2022               85               89                      1550                       1541                      1610                       1622             0.3312             0.6688
+    3  NYL             LAS             05/10/2022               71               99                      1490                       1470                      1650                       1675             0.2011             0.7989
+    4  CHI             ATL             06/02/2022               88               74                      1591                       1605                      1500                       1483              0.612              0.388
+    5  CON             PHO             06/15/2022               79               82                      1520                       1512                      1560                       1571             0.4432             0.5568
+    6  DAL             WAS             06/22/2022              101               95                      1470                       1489                      1540                       1518             0.5789             0.4211
+    7  IND             SEA             07/01/2022               68               90                      1400                       1382                      1541                       1560             0.1523             0.8477
+    8  MIN             LVA             07/14/2022               92               87                      1622                       1636                      1591                       1578             0.6011             0.3989
+    9  LAS             CON             07/28/2022              105               96                      1675                       1690                      1512                       1497             0.6987             0.3013
+   10  ATL             NYL             08/03/2022               83               79                      1605                       1596                      1470                       1461             0.6203             0.3797
+
+                                                   WNBA Games Report
+
+  Obs   Game Date  Home Team  Away Team  Winner  Winning Team  Home Team Rating Change  Away Team Rating Change
+    1  05/06/2022  LVA        CHI        Home    LVA                          -11.0000                  14.0000
+    2  05/08/2022  SEA        MIN        Away    MIN                            9.0000                 -12.0000
+    3  05/10/2022  NYL        LAS        Away    LAS                           20.0000                 -25.0000
+    4  06/02/2022  CHI        ATL        Home    CHI                          -14.0000                  17.0000
+    5  06/15/2022  CON        PHO        Away    PHO                            8.0000                 -11.0000
+    6  06/22/2022  DAL        WAS        Home    DAL                          -19.0000                  22.0000
+    7  07/01/2022  IND        SEA        Away    SEA                           18.0000                 -19.0000
+    8  07/14/2022  MIN        LVA        Home    MIN                          -14.0000                  13.0000
+    9  07/28/2022  LAS        CON        Home    LAS                          -15.0000                  15.0000
+   10  08/03/2022  ATL        NYL        Home    ATL                            9.0000                   9.0000
+
+                                               WNBA Games Report in 2022
+
+Month=5
+
+  Obs      Date  Home Team  Away Team  Winner      Difference in Scores  
+    1  05/06/22  LVA        CHI        Home    Less than 10 points
+    2  05/10/22  NYL        LAS        Away    More than 20 points
+    3  05/08/22  SEA        MIN        Away    Less than 10 points
+The number of the observations =  = 3
+
+Month=6
+
+  Obs      Date  Home Team  Away Team  Winner      Difference in Scores  
+    4  06/02/22  CHI        ATL        Home    Between 10 and 20 points
+    5  06/15/22  CON        PHO        Away    Less than 10 points
+    6  06/22/22  DAL        WAS        Home    Less than 10 points
+The number of the observations =  = 3
+
+Month=7
+
+  Obs      Date  Home Team  Away Team  Winner      Difference in Scores  
+    7  07/01/22  IND        SEA        Away    More than 20 points
+    8  07/28/22  LAS        CON        Home    Less than 10 points
+    9  07/14/22  MIN        LVA        Home    Less than 10 points
+The number of the observations =  = 3
+
+Month=8
+
+  Obs      Date  Home Team  Away Team  Winner      Difference in Scores  
+   10  08/03/22  ATL        NYL        Home    Less than 10 points
+The number of the observations =  = 1
+
