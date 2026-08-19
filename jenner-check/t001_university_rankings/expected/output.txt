@@ -1,0 +1,17 @@
+
+  Obs  rank        uni       city  state  tuition_fees
+-----  ----  ---------  ---------  -----  ------------
+    1  1     Princeton  Princeton  NJ            56010
+    2  2     Harvard    Cambridge  MA            55587
+    3  2     MIT        Cambridge  MA            55878
+    4  4     Yale       NewHaven   CT            59950
+    5  5     Stanford   Stanford   CA            56169
+
+US News Rank (2022)  University       City  State  Tuition and Fees
+-------------------  ----------  ---------  -----  ----------------
+1                    Princeton   Princeton  NJ                56010
+2                    Harvard     Cambridge  MA                55587
+2                    MIT         Cambridge  MA                55878
+4                    Yale        NewHaven   CT                59950
+5                    Stanford    Stanford   CA                56169
+

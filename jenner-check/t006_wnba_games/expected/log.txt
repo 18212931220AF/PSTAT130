@@ -1,0 +1,43 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA wnba
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote wnba (10 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=wnba
+
+NOTE: PROC CONTENTS completed: 10 observations, 11 variables
+NOTE: PROC PRINT data=wnba
+
+NOTE: PROC PRINT completed: 10 observations printed, 11 variables
+NOTE: DATA wnba2
+
+
+NOTE: Read 10 rows from wnba.
+NOTE: Wrote wnba2 (10 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=wnba2
+
+NOTE: PROC PRINT completed: 10 observations printed, 7 variables
+NOTE: DATA wnba3
+
+
+NOTE: Read 10 rows from wnba2.
+NOTE: Wrote wnba3 (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=wnba3
+
+NOTE: Read 10 rows from wnba3.
+NOTE: Wrote wnba3_sorted (10 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=wnba3_sorted
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables

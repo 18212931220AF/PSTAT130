@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library HOMEWORK assigned path=/tmp/work/r_e3bbb7e8b12b4ecd8768b71c73b69e42/work/fad2ae38-8d7a-4138-ab3f-050fc7b04b63.
+NOTE: DATA homework.cleanup
+
+NOTE: Processing inline DATALINES (17 lines)
+
+NOTE: Read 17 rows from DATALINES.
+NOTE: Wrote homework.cleanup (17 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $locationfmt defined (3 ranges).
+NOTE: FORMAT orgfmt defined (2 ranges).
+NOTE: Option LINESIZE changed to 85.
+NOTE: Option TITLE changed to Cleanup Hours Report.
+NOTE: PROC PRINT data=homework.cleanup
+
+NOTE: PROC PRINT completed: 9 observations printed, 4 variables
+NOTE: PROC CONTENTS data=homework.cleanup
+
+NOTE: PROC CONTENTS completed: 17 observations, 6 variables

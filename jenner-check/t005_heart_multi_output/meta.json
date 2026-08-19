@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_heart_multi_output",
+  "source_file": "HW 7.sas",
+  "source_blob_sha": "7703fb93fb960da785cac2cd756e8684b53b1ae8",
+  "source_commit": "ce08ec06060b7e623ef6bdd7b17d941a86d5fca2",
+  "notes": "Multi-dataset conditional OUTPUT split by SHOCK category, RETAIN+SUM accumulator, compound sum statement, BY-group FIRST./LAST. running total, and a 3-year bill-projection OUTPUT loop, against a mock hw.heart-shaped dataset built inline with the same SHOCK categories/columns the repo's DATA step branches on. PROC GCHART/GPLOT (graphics) omitted -- not the compatibility surface under test here."
+}

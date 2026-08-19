@@ -1,0 +1,41 @@
+The Jenner System                                                     09:16 19AUG2026
+                                Cleanup Hours Report
+
+
+Event Date  Organization Type          Location  Cleanup Hours
+----------  -----------------  ----------------  -------------
+  06/04/22         Individual  Folly Beach                 1.5
+  06/11/22         Individual  Sullivans Island              2
+  06/18/22         Individual  Sullivans Island              1
+  06/25/22         Individual  Folly Beach                 0.5
+  07/02/22         Individual  Folly Beach                 2.5
+  07/09/22              Group  Sullivans Island              2
+  07/16/22         Individual  Folly Beach                   1
+  07/23/22              Group  Folly Beach                 2.5
+  07/30/22              Group  Sullivans Island            1.5
+Total number of observations =  = 9
+
+The Jenner System                                                     09:16 19AUG2026
+                                Cleanup Hours Report
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: homework.cleanup
+Observations:  17
+Variables:     6
+
+Variables (in alphabetical order):
+
+  #  Variable   Type    Len  Format     Label
+---  ---------  ----  -----  ---------  -----
+  1  bags        Num      8             
+  2  date        Num      8  MMDDYY10.  
+  3  hours       Num      8             
+  4  location   Char      2             
+  5  org         Num      8             
+  6  volunteer  Char     20             
+
+-------------------------------------------------------------------------------
+

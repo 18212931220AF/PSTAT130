@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_olympics_input",
+  "source_file": "HW 3.sas",
+  "source_blob_sha": "3af07f205b15ff00f90aa919d31457f7a5208b71",
+  "source_commit": "ce08ec06060b7e623ef6bdd7b17d941a86d5fca2",
+  "notes": "Two INPUT styles (column-range 168-176 style, then pointer+informat @168 date9. style) against a small mock Olympics-shaped fixed-column dataset built inline at the exact column offsets the repo's own INPUT statements read; PROC CONTENTS/SORT/PRINT with BY+PAGEBY+LABEL+WHERE follow unmodified."
+}

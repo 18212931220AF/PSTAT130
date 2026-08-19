@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_wnba_games",
+  "source_file": "HW4.sas",
+  "source_blob_sha": "5c0652a52cb1fa29a43cff7014177e5d4981b5a7",
+  "source_commit": "ce08ec06060b7e623ef6bdd7b17d941a86d5fca2",
+  "notes": "Win/loss + rating-change DATA step logic, KEEP list, MONTH() extraction, and the score-difference string categorization (with the student's own $30-length fix applied) against a mock WNBA-games-shaped dataset built inline to match wnba's columns (normally loaded via PROC IMPORT from an xlsx not shipped in the repo); PROC SORT + PROC PRINT BY/PAGEBY follow unmodified."
+}

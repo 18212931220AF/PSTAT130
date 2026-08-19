@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-19T09:17:26Z",
+  "_captured_run_id": "r_ac42a54bc6354e22a2f8071cb8d25805",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 15 rows from DATALINES.",
+    "NOTE: Wrote hw.marketing (15 rows, 7 columns).",
+    "NOTE: Read 15 rows from hw.marketing.",
+    "NOTE: Wrote marketing_sorted (15 rows, 7 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

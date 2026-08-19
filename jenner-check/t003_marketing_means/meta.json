@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_marketing_means",
+  "source_file": "HW 6.sas",
+  "source_blob_sha": "cf1cc46d63af79770417a397f8f4bbb7ab4654ef",
+  "source_commit": "ce08ec06060b7e623ef6bdd7b17d941a86d5fca2",
+  "notes": "PROC MEANS (default, then N/MEAN/STDDEV/MAXDEC=2 with VAR, then BY-group after PROC SORT) against the same mock marketing dataset as t002."
+}

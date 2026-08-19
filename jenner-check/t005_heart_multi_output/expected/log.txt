@@ -1,0 +1,77 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library HW assigned path=/tmp/work/r_0089a65057d845aea160074d537fa47f/work/e559fe5d-bbe0-44e6-b5f1-023d9d993012.
+NOTE: DATA hw.heart
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote hw.heart (20 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CONTENTS data=hw.heart
+
+NOTE: PROC CONTENTS completed: 20 observations, 8 variables
+NOTE: DATA Bacter Cardio Hypovol Neuro NonShock other
+
+NOTE: Multi-output DATA step splits stream into: Bacter Cardio Hypovol Neuro NonShock other
+
+NOTE: Read 20 rows from hw.heart.
+NOTE: Wrote Bacter (4 rows, 8 columns).
+NOTE: Wrote Cardio (4 rows, 8 columns).
+NOTE: Wrote Hypovol (4 rows, 8 columns).
+NOTE: Wrote Neuro (1 rows, 8 columns).
+NOTE: Wrote NonShock (2 rows, 8 columns).
+NOTE: Wrote other (5 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA h1
+
+
+NOTE: Read 20 rows from hw.heart.
+NOTE: Wrote h1 (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=h1
+
+NOTE: PROC PRINT completed: 20 observations printed, 9 variables
+NOTE: DATA h2
+
+
+NOTE: Read 20 rows from hw.heart.
+NOTE: Wrote h2 (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=h2
+
+NOTE: PROC PRINT completed: 20 observations printed, 9 variables
+NOTE: PROC SORT data=hw.heart
+
+NOTE: Read 20 rows from hw.heart.
+NOTE: Wrote heart_sorted (20 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA h3
+
+
+NOTE: Read 20 rows from heart_sorted.
+NOTE: Wrote h3 (6 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=h3
+
+NOTE: PROC PRINT completed: 6 observations printed, 2 variables
+NOTE: DATA bills
+
+
+NOTE: Read 20 rows from hw.heart.
+NOTE: Wrote bills (60 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=bills
+
+NOTE: PROC PRINT completed: 60 observations printed, 3 variables

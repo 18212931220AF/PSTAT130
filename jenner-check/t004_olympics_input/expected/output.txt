@@ -1,0 +1,94 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.olympics
+Observations:  6
+Variables:     7
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  age        Num      8          
+  2  day       Char      9          
+  3  event     Char     50          
+  4  medal     Char      6          
+  5  name      Char     50          
+  6  sex       Char      1          
+  7  sport     Char     22          
+
+-------------------------------------------------------------------------------
+
+                                                Olympics Report in 2016
+
+
+      day       sport            name  sex  age                  event  medal
+---------  ----------  --------------  ---  ---  ---------------------  -----
+05AUG2016  Gymnastics  Simone Biles    F     23  Individual All-Around  Gold
+14AUG2016  Athletics   Usain Bolt      M     29  100m                   Gold
+12AUG2016  Swimming    Katie Ledecky   F     19  800m Freestyle         Gold
+13AUG2016  Swimming    Michael Phelps  M     31  4x100m Medley Relay    Gold
+20AUG2016  Athletics   Allyson Felix   F     30  4x400m Relay           Gold
+21AUG2016  Basketball  Kevin Durant    M     27  Team                   Gold
+Total number of the observations =  = 6
+
+                                                Olympics Report in 2016
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.Olympics2
+Observations:  6
+Variables:     7
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  -----
+  1  age        Num      8          
+  2  day        Num      8          
+  3  event     Char     50          
+  4  medal     Char      6          
+  5  name      Char     50          
+  6  sex       Char      1          
+  7  sport     Char     22          
+
+-------------------------------------------------------------------------------
+
+The Jenner System                                09:14 19AUG2026
+                    Olympics Records Report                    3
+
+
+  Obs         day       sport            name  sex  age                  event  medal
+-----  ----------  ----------  --------------  ---  ---  ---------------------  -----
+    1  08/05/2016  Gymnastics  Simone Biles    F     23  Individual All-Around  Gold
+    2  08/14/2016  Athletics   Usain Bolt      M     29  100m                   Gold
+    3  08/12/2016  Swimming    Katie Ledecky   F     19  800m Freestyle         Gold
+    4  08/13/2016  Swimming    Michael Phelps  M     31  4x100m Medley Relay    Gold
+    5  08/20/2016  Athletics   Allyson Felix   F     30  4x400m Relay           Gold
+    6  08/21/2016  Basketball  Kevin Durant    M     27  Team                   Gold
+
+The Jenner System                                09:14 19AUG2026
+                      2016 Summer Olympics                     3
+                  -Subset of Team USA Medals-
+                (Sorted by Gender, Sport, Medal)
+
+
+Gender=F
+
+  Obs       sport                  event  Type of Medal    Athlete Name  
+    1  Athletics   4x400m Relay           Gold           Allyson Felix
+    2  Gymnastics  Individual All-Around  Gold           Simone Biles
+    3  Swimming    800m Freestyle         Gold           Katie Ledecky
+Total number of the observations =  = 3
+
+Gender=M
+
+  Obs       sport                  event  Type of Medal    Athlete Name  
+    4  Athletics   100m                   Gold           Usain Bolt
+    5  Basketball  Team                   Gold           Kevin Durant
+    6  Swimming    4x100m Medley Relay    Gold           Michael Phelps
+Total number of the observations =  = 3
+

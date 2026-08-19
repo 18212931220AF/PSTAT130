@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_cleanup_format",
+  "source_file": "HW 2.sas",
+  "source_blob_sha": "4151d7dea197628727ac6b68f5c4e11b5061f11b",
+  "source_commit": "ce08ec06060b7e623ef6bdd7b17d941a86d5fca2",
+  "notes": "PROC FORMAT defining a custom $ character format and a numeric range format, applied via FORMAT statement on PROC PRINT with LABEL/WHERE (OR + range comparison)/NOOBS, against a mock homework.cleanup-shaped dataset built inline (same location codes and 1500-unit org threshold the repo's own formats describe)."
+}
